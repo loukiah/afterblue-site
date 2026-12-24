@@ -51,6 +51,7 @@ export default function (eleventyConfig) {
     const i = list.findIndex((w) => w.url === url);
     return list.length > 1 && i > -1 ? list[(i + 1) % list.length] : null;
   });
+  eleventyConfig.addFilter("bySlug", (list, slug) => list.find((w) => w.data.slug === slug) || list[0] || null);
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
 
