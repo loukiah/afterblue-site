@@ -25,7 +25,10 @@ content:
       - { name: order, label: Order on the Weddings page, type: number, description: "1 comes first" }
       - { name: published, label: Show on the site, type: boolean, default: true }
       - { name: cover, label: Cover photo (shown on the Weddings page), type: image }
+      - { name: summary, label: "One line for the Weddings page, e.g. A long day by the sea, on digital and 35mm film", type: string }
       - { name: intro, label: Short line under the title (optional), type: text }
+      - { name: shotOn, label: "Line after the photos, e.g. Photographed on digital and 35mm film", type: string }
+      - { name: quote, label: "A few words from the couple (optional)", type: text }
       - { name: photos, label: "Photos, in order (two upright photos in a row sit side by side)", type: image, list: true }
 
   - name: home

@@ -10,9 +10,30 @@ section: weddings
     {% if intro %}<p class="lede">{{ intro }}</p>{% endif %}
   </header>
   {{ story(photos, title + (", " + place if place else "")) }}
-  {%- set next = collections.weddings | nextOf(page.url) -%}
-  <nav class="after" aria-label="More">
-    {% if next %}<a href="{{ next.url }}">Next: {{ next.data.title }}</a>{% endif %}
-    <a href="/pricing/">Collections and booking</a>
-  </nav>
+  {% if shotOn %}<p class="shoton">{{ shotOn }}</p>{% endif %}
+  {% if quote %}
+  <blockquote class="quote">
+    <p>{{ quote }}</p>
+    <footer>{{ title }}</footer>
+  </blockquote>
+  {% endif %}
+  {%- set others = collections.weddings | others(page.url) -%}
+  {% if others.length %}
+  <section class="more" aria-label="More weddings">
+    <h2>More weddings</h2>
+    <div class="tiles small">
+    {%- for w in others -%}
+      <a class="tile" href="{{ w.url }}">
+        <figure>{{ img(w.data.cover | photo, "(max-width: 700px) 100vw, 340px", w.data.title) }}</figure>
+        <span class="tname">{{ w.data.title }}</span>
+        {% if w.data.place %}<span class="tplace">{{ w.data.place }}</span>{% endif %}
+      </a>
+    {%- endfor -%}
+    </div>
+  </section>
+  {% endif %}
+  <section class="closing">
+    <p>Planning your wedding?</p>
+    <a class="btn" href="/pricing/#enquire">Tell me about your day</a>
+  </section>
 </article>

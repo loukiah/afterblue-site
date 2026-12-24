@@ -14,6 +14,7 @@ permalink: /weddings/
       <figure>{{ img(w.data.cover | photo, "(max-width: 700px) 100vw, 520px", w.data.title) }}</figure>
       <span class="tname">{{ w.data.title }}</span>
       {% if w.data.place %}<span class="tplace">{{ w.data.place }}</span>{% endif %}
+      {% if w.data.summary %}<span class="tsum">{{ w.data.summary }}</span>{% endif %}
     </a>
   {%- endfor -%}
   </div>
