@@ -1,0 +1,18 @@
+---
+layout: base.njk
+section: weddings
+---
+{%- from "photo.njk" import img, story -%}
+<article class="wedding">
+  <header class="wtitle">
+    <h1>{{ title }}</h1>
+    {% if place %}<p class="place">{{ place }}</p>{% endif %}
+    {% if intro %}<p class="lede">{{ intro }}</p>{% endif %}
+  </header>
+  {{ story(photos, title + (", " + place if place else "")) }}
+  {%- set next = collections.weddings | nextOf(page.url) -%}
+  <nav class="after" aria-label="More">
+    {% if next %}<a href="{{ next.url }}">Next: {{ next.data.title }}</a>{% endif %}
+    <a href="/pricing/">Collections and booking</a>
+  </nav>
+</article>

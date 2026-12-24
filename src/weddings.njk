@@ -1,0 +1,20 @@
+---
+layout: base.njk
+title: Weddings
+section: weddings
+description: "Weddings photographed by After Blue, in Berlin, Cyprus and abroad."
+permalink: /weddings/
+---
+{%- from "photo.njk" import img -%}
+<section class="index">
+  <h1>Weddings</h1>
+  <div class="tiles">
+  {%- for w in collections.weddings -%}
+    <a class="tile" href="{{ w.url }}">
+      <figure>{{ img(w.data.cover | photo, "(max-width: 700px) 100vw, 520px", w.data.title) }}</figure>
+      <span class="tname">{{ w.data.title }}</span>
+      {% if w.data.place %}<span class="tplace">{{ w.data.place }}</span>{% endif %}
+    </a>
+  {%- endfor -%}
+  </div>
+</section>

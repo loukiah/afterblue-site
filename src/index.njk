@@ -1,0 +1,15 @@
+---
+layout: base.njk
+seoTitle: "After Blue | Wedding photographer in Berlin and Cyprus"
+---
+{%- from "photo.njk" import img, story -%}
+<section class="hero">
+  <figure>{{ img(home.hero | photo, "(max-width: 700px) 92vw, 520px", "A couple running along the beach holding hands", true) }}</figure>
+  <p class="intro">{{ home.intro }}</p>
+  <a class="btn" href="/weddings/">See weddings</a>
+</section>
+{{ story(home.photos, "Wedding photography by After Blue") }}
+<section class="closing">
+  <p>Collections start at €1,400.</p>
+  <a class="btn" href="/pricing/">Collections and booking</a>
+</section>

@@ -1,0 +1,22 @@
+{%- macro img(p, sizes="(max-width: 900px) 100vw, 1100px", alt="", eager=false) -%}
+{%- if p -%}
+<img src="{{ p.src }}"{% if p.small %} srcset="{{ p.small }} 1000w, {{ p.src }} 2000w" sizes="{{ sizes }}"{% endif %}{% if p.w %} width="{{ p.w }}" height="{{ p.h }}"{% endif %} alt="{{ alt }}"{% if not eager %} loading="lazy"{% endif %} decoding="async">
+{%- endif -%}
+{%- endmacro -%}
+
+{%- macro story(list, label="") -%}
+<div class="story">
+{%- for r in list | rows -%}
+  {%- if r.pair -%}
+  <div class="row pair">
+    <figure>{{ img(r.pair[0], "(max-width: 700px) 100vw, 540px", label) }}</figure>
+    <figure>{{ img(r.pair[1], "(max-width: 700px) 100vw, 540px", label) }}</figure>
+  </div>
+  {%- else -%}
+  <div class="row {{ 'solo' if r.one.tall else ('wide' if r.one.tall == false else 'auto') }}">
+    <figure>{{ img(r.one, "(max-width: 900px) 100vw, 1100px", label) }}</figure>
+  </div>
+  {%- endif -%}
+{%- endfor -%}
+</div>
+{%- endmacro -%}

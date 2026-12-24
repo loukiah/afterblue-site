@@ -1,0 +1,94 @@
+# Pages CMS: the editor for afterblueweddings.com (app.pagescms.org)
+# Everything you can change without code is defined here.
+# Photos: export them from Lightroom at 2000 px on the long side, JPG, before uploading.
+
+media:
+  input: src/media
+  output: /media
+
+content:
+  - name: weddings
+    label: Weddings
+    type: collection
+    path: src/weddings
+    format: yaml-frontmatter
+    filename: "{fields.slug}.md"
+    exclude: [weddings.11tydata.json]
+    view:
+      primary: title
+      fields: [title, place, order, published]
+      sort: [order]
+    fields:
+      - { name: title, label: Couple, type: string, required: true, description: "e.g. Demos & Evie" }
+      - { name: slug, label: Web address, type: string, required: true, description: "Lowercase with dashes, e.g. demos-evie. The page will be afterblueweddings.com/weddings/demos-evie" }
+      - { name: place, label: Place, type: string, description: "e.g. Tulum, Mexico" }
+      - { name: order, label: Order on the Weddings page, type: number, description: "1 comes first" }
+      - { name: published, label: Show on the site, type: boolean, default: true }
+      - { name: cover, label: Cover photo (shown on the Weddings page), type: image }
+      - { name: intro, label: Short line under the title (optional), type: text }
+      - { name: photos, label: "Photos, in order (two upright photos in a row sit side by side)", type: image, list: true }
+
+  - name: home
+    label: Home page
+    type: file
+    path: src/_data/home.json
+    format: json
+    fields:
+      - { name: hero, label: First photo, type: image }
+      - { name: intro, label: Line under the first photo, type: text }
+      - { name: photos, label: "Photos, in order", type: image, list: true }
+
+  - name: about
+    label: About page
+    type: file
+    path: src/_data/about.json
+    format: json
+    fields:
+      - { name: image, label: Photo, type: image }
+      - { name: paragraphs, label: Paragraphs, type: text, list: true }
+
+  - name: pricing
+    label: Pricing page
+    type: file
+    path: src/_data/pricing.json
+    format: json
+    fields:
+      - { name: intro, label: Text under "Collections", type: text }
+      - { name: image, label: Photo next to the collections, type: image }
+      - name: collections
+        label: Collections
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: price, label: Price, type: string, description: "e.g. €2,200" }
+          - { name: text, label: What's included, type: text }
+      - { name: stepsImage, label: Photo next to "How booking works", type: image }
+      - { name: steps, label: How booking works, type: string, list: true }
+      - { name: goodToKnow, label: Good to know (small text), type: text }
+
+  - name: site
+    label: Contact & settings
+    type: file
+    path: src/_data/site.json
+    format: json
+    fields:
+      - { name: email, label: Email, type: string }
+      - { name: instagram, label: Instagram link, type: string }
+      - { name: places, label: Places in the footer, type: string }
+      - { name: formEndpoint, label: Enquiry form address, type: string, description: "Leave as it is unless Claude set it up" }
+      - { name: title, label: Title for Google, type: string }
+      - { name: description, label: Description for Google, type: text }
+
+  - name: impressum
+    label: Impressum
+    type: file
+    path: src/_data/impressum.json
+    format: json
+    fields:
+      - { name: name, label: Full name, type: string }
+      - { name: street, label: Street and number, type: string }
+      - { name: zip, label: Postcode, type: string }
+      - { name: city, label: City, type: string }
+      - { name: country, label: Country, type: string }
+      - { name: vatNote, label: VAT note, type: string }

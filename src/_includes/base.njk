@@ -1,0 +1,43 @@
+{%- from "photo.njk" import img -%}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ seoTitle or (title + " | After Blue" if title else site.title) }}</title>
+<meta name="description" content="{{ description or site.description }}">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="After Blue">
+<meta property="og:title" content="{{ seoTitle or (title + ' | After Blue' if title else site.title) }}">
+<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}{{ ogImage or home.hero }}">
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v={{ build }}">
+{% if page.url == "/" %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"After Blue","description":"{{ site.description }}","url":"{{ site.url }}/","email":"{{ site.email }}","areaServed":["Berlin","Germany","Cyprus"],"sameAs":["{{ site.instagram }}"]}</script>{% endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="mark" href="/" aria-label="After Blue, home">After <span>|</span> Blue</a>
+  <nav aria-label="Main">
+    <a href="/weddings/"{% if section == "weddings" %} aria-current="page"{% endif %}>Weddings</a>
+    <a href="/about/"{% if section == "about" %} aria-current="page"{% endif %}>About</a>
+    <a href="/pricing/"{% if section == "pricing" %} aria-current="page"{% endif %}>Pricing</a>
+    <a href="/pricing/#enquire">Contact</a>
+  </nav>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="foot">
+  <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+  <a href="{{ site.instagram }}" rel="noopener">Instagram</a>
+  <span>{{ site.places }}</span>
+  <span class="legal"><a href="/impressum/">Impressum</a> <a href="/privacy/">Privacy</a></span>
+</footer>
+<script src="/assets/site.js?v={{ build }}" defer></script>
+</body>
+</html>

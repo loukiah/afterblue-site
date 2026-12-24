@@ -1,0 +1,14 @@
+---
+layout: base.njk
+title: Impressum
+noindex: true
+permalink: /impressum/
+---
+<section class="legalpage">
+  <h1>Impressum</h1>
+  <p>Angaben gemäß § 5 DDG</p>
+  <p>{{ impressum.name }}<br>{{ impressum.street }}<br>{{ impressum.zip }} {{ impressum.city }}<br>{{ impressum.country }}</p>
+  <p>E-Mail: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  <p>{{ impressum.vatNote }}</p>
+  <p>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: {{ impressum.name }}, Anschrift wie oben.</p>
+</section>

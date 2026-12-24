@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: About
+section: about
+description: "Documentary wedding photographer based in Berlin, working in Cyprus and abroad."
+permalink: /about/
+---
+{%- from "photo.njk" import img -%}
+<section class="split about">
+  <div class="text">
+    <h1>About</h1>
+    {% for p in about.paragraphs %}<p>{{ p | safe }}</p>{% endfor %}
+    <a class="btn" href="/pricing/#enquire">Tell me about your day</a>
+  </div>
+  <figure>{{ img(about.image | photo, "(max-width: 900px) 100vw, 420px", "A bride in her dress, photographed in black and white") }}</figure>
+</section>
