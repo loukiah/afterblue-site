@@ -40,7 +40,7 @@ content:
       - { name: hero, label: First photo, type: image }
       - { name: intro, label: Line under the first photo, type: text }
       - { name: photos, label: "Photos, in order (8 to 10 work best)", type: image, list: true }
-      - { name: featured, label: "Wedding shown on the home page (its web address, e.g. demos-evie)", type: string }
+      - { name: featured, label: "Weddings shown at the end of the home page (their web address, e.g. demos-evie)", type: string, list: true }
 
   - name: about
     label: About page

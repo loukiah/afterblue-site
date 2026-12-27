@@ -11,8 +11,10 @@
     "/media/photos/sel-37.jpg",
     "/media/photos/valky-045.jpg",
     "/media/photos/valky-209.jpg",
-    "/media/photos/sel-31.jpg",
-    "/media/photos/sel-39.jpg"
+    "/media/photos/sel-31.jpg"
   ],
-  "featured": "valentina-kyriakos"
+  "featured": [
+    "valentina-kyriakos",
+    "demos-evie"
+  ]
 }

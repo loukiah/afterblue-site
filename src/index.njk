@@ -9,7 +9,8 @@ seoTitle: "After Blue | Wedding photographer in Berlin and Cyprus"
   <a class="btn" href="/weddings/">See weddings</a>
 </section>
 {{ story(home.photos, "Wedding photography by After Blue") }}
-{%- set fw = collections.weddings | bySlug(home.featured) -%}
+{%- for slug in home.featured -%}
+{%- set fw = collections.weddings | bySlug(slug, false) -%}
 {%- if fw -%}
 <section class="feature">
   <a href="{{ fw.url }}">
@@ -20,7 +21,4 @@ seoTitle: "After Blue | Wedding photographer in Berlin and Cyprus"
   <a class="btn" href="{{ fw.url }}">See their day</a>
 </section>
 {%- endif -%}
-<section class="closing">
-  <p>Collections start at €1,400.</p>
-  <a class="btn" href="/pricing/">Collections and booking</a>
-</section>
+{%- endfor -%}
