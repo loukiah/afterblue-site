@@ -181,3 +181,28 @@ h2{font:400 27px/1.2 var(--serif);margin:0}
   .colls,.booking .steps{grid-template-columns:minmax(0,1fr);gap:56px}
   .enquire h2.big{font-size:40px}
 }
+
+/* weddings, wedding page, about: same language as home and pricing */
+.index{max-width:1280px;padding-top:72px}
+.index h1{font-size:72px;line-height:1;margin-bottom:64px}
+.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:96px 48px}
+.tiles .tile:nth-child(even){margin-top:120px}
+.tile .tname{font:300 34px/1.1 var(--serif);margin-top:24px}
+.tsum{font-size:15px}
+.tiles.small{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:48px 32px}
+.tiles.small .tile:nth-child(even){margin-top:0}
+.tiles.small .tname{font-size:24px}
+.wedding .wtitle{max-width:1280px;padding-top:72px;text-align:left;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 40px}
+.wtitle h1{font-size:72px;line-height:1;margin:0}
+.wtitle .lede{margin:0;max-width:420px}
+.about{max-width:1280px;padding-top:72px;align-items:center}
+.about .text{max-width:520px}
+.about h1{font-size:72px;line-height:1;margin-bottom:40px}
+.about p:first-of-type{font:300 28px/1.35 var(--serif);color:var(--ink)}
+.about figure{max-width:520px;flex:1 1 380px}
+@media (max-width:800px){
+  .index h1,.wtitle h1,.about h1{font-size:52px}
+  .tiles{grid-template-columns:minmax(0,1fr);gap:64px}
+  .tiles .tile:nth-child(even){margin-top:0}
+  .about p:first-of-type{font-size:23px}
+}
