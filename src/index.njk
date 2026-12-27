@@ -9,6 +9,7 @@ seoTitle: "After Blue | Wedding photographer in Berlin and Cyprus"
   <a class="btn" href="/weddings/">See weddings</a>
 </section>
 {{ story(home.photos, "Wedding photography by After Blue") }}
+<div class="features">
 {%- for slug in home.featured -%}
 {%- set fw = collections.weddings | bySlug(slug, false) -%}
 {%- if fw -%}
@@ -22,3 +23,4 @@ seoTitle: "After Blue | Wedding photographer in Berlin and Cyprus"
 </section>
 {%- endif -%}
 {%- endfor -%}
+</div>
