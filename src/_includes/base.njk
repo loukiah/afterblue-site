@@ -5,13 +5,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ seoTitle or (title + " | After Blue" if title else site.title) }}</title>
-<meta name="description" content="{{ description or site.description }}">
+<meta name="description" content="{{ description or summary or site.description }}">
 {% if noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="After Blue">
 <meta property="og:title" content="{{ seoTitle or (title + ' | After Blue' if title else site.title) }}">
-<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:description" content="{{ description or summary or site.description }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:image" content="{{ site.url }}{{ ogImage or home.hero }}">
 <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>

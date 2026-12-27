@@ -24,9 +24,10 @@
   "stepsImage": "/media/photos/sel-19.jpg",
   "steps": [
     "Tell me about your day.",
-    "Get everything you need to know by email, and book a call if you like.",
-    "Sign online and keep your date."
+    "You'll get all the details by email, and we can talk if you like.",
+    "Sign online, and the date is yours."
   ],
   "goodToKnow": "Photos arrive within 8 weeks, film up to 4 weeks later because it goes to a lab. Your gallery stays online for 12 months. You can move your date once at no cost, if I am free on the new one.",
-  "travel": "Travel within Berlin is included. Elsewhere it's part of your quote."
+  "travel": "Travel within Berlin is included. Elsewhere it's part of your quote.",
+  "replyLine": "I reply within two days."
 }

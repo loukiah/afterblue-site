@@ -29,16 +29,17 @@ permalink: /pricing/
 </section>
 <section class="enquire" id="enquire">
   <h2 class="big">Tell me about your day</h2>
+  <p class="reply">{{ pricing.replyLine }}</p>
   <form class="form" method="post" action="{{ site.formEndpoint or ('mailto:' + site.email) }}" data-endpoint="{{ site.formEndpoint }}">
     <label>Your names<input name="names" required autocomplete="name"></label>
     <label>Email<input name="email" type="email" required autocomplete="email"></label>
-    <label>Date<input name="date" placeholder="Or roughly"></label>
+    <label>Date<input name="date" placeholder="Or the month"></label>
     <label>Place<input name="place"></label>
     <label>Guests<input name="guests" inputmode="numeric"></label>
     <label>Collection
       <select name="collection"><option>Not sure yet</option>{% for c in pricing.collections %}<option>{{ c.name }}</option>{% endfor %}</select>
     </label>
-    <label class="full">Anything else<textarea name="message" rows="3"></textarea></label>
+    <label class="full">Anything you'd like me to know<textarea name="message" rows="3"></textarea></label>
     <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="full send"><button class="btn" type="submit">Send</button><p class="status" role="status"></p></div>
     <p class="full consent">I use your details only to reply. <a href="/privacy/">Privacy</a> · <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>

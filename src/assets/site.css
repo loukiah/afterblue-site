@@ -206,3 +206,20 @@ h2{font:400 27px/1.2 var(--serif);margin:0}
   .tiles .tile:nth-child(even){margin-top:0}
   .about p:first-of-type{font-size:23px}
 }
+
+/* review pass */
+.links{display:flex;flex-wrap:wrap;gap:16px 32px;margin:0}
+.reply{color:var(--text);margin:-36px 0 48px}
+.closing{margin-top:140px;padding:0 20px}
+.closing p{font:300 34px/1.3 var(--serif)}
+@media (max-width:800px){
+  .story{margin-top:72px;gap:40px}
+  .row.pair,.row.pair:nth-child(even){grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+  .row.solo figure{width:86%}
+  .booking .steps{gap:32px}
+  .booking .n{font-size:36px;margin-bottom:8px}
+  .booking,.enquire,.features{margin-top:96px}
+  .closing{margin-top:96px}
+  .closing p{font-size:28px}
+  .reply{margin:-24px 0 32px}
+}
