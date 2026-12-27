@@ -1,29 +1,32 @@
 {
-  "intro": "Every wedding is a little different, so each collection is a starting point we shape around your day. Travel within Berlin is included. For weddings elsewhere, travel is part of your quote.",
+  "intro": "Each one is shaped around your day.",
   "image": "/media/photos/sel-24.jpg",
   "collections": [
     {
       "name": "City wedding",
-      "price": "€1,400",
-      "text": "For a registry office and a small celebration after. Portraits of the two of you, your family, and an online gallery to share."
+      "price": "from €1,400",
+      "text": "The registry office and a small celebration after.",
+      "image": "/media/photos/valky-041.jpg"
     },
     {
       "name": "Full day",
-      "price": "€2,200",
-      "text": "From getting ready in the morning to the first dances at night. A call before the day to plan it together, portraits, family photos and an online gallery."
+      "price": "from €2,200",
+      "text": "From getting ready to the first dance.",
+      "image": "/media/photos/sel-24.jpg"
     },
     {
       "name": "Weekend",
-      "price": "€3,200",
-      "text": "For when everyone gathers for a few days. The wedding day, plus the welcome dinner, a day at the beach or the morning after."
+      "price": "from €3,200",
+      "text": "The whole celebration, over a few days.",
+      "image": "/media/photos/valky-224.jpg"
     }
   ],
   "stepsImage": "/media/photos/sel-19.jpg",
   "steps": [
-    "Tell me your date, the place and roughly how many guests, using the form below.",
-    "You get an email straight away with everything you need to know. If you'd like to talk first, you can book a short call there.",
-    "When you're ready, I send you a link to sign the contract online and pay 30% to keep your date.",
-    "The rest is due 14 days before the wedding."
+    "Tell me about your day.",
+    "Get everything you need to know by email, and book a call if you like.",
+    "Sign online and keep your date."
   ],
-  "goodToKnow": "Photos arrive within 8 weeks, film up to 4 weeks later because it goes to a lab. Your gallery stays online for 12 months. You can move your date once at no cost, if I am free on the new one."
+  "goodToKnow": "Photos arrive within 8 weeks, film up to 4 weeks later because it goes to a lab. Your gallery stays online for 12 months. You can move your date once at no cost, if I am free on the new one.",
+  "travel": "Travel within Berlin is included. Elsewhere it's part of your quote."
 }

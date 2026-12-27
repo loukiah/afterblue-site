@@ -1,50 +1,46 @@
 ---
 layout: base.njk
-title: Collections and booking
+title: Collections
 section: pricing
 description: "Wedding photography collections from €1,400, and how booking works."
 permalink: /pricing/
 ---
 {%- from "photo.njk" import img -%}
-<section class="split">
-  <div class="text">
+<section class="pricing">
+  <header class="phead">
     <h1>Collections</h1>
-    <p class="lede">{{ pricing.intro }}</p>
+    <p>{{ pricing.intro }}</p>
+  </header>
+  <div class="colls">
     {% for c in pricing.collections %}
-    <div class="coll">
-      <div class="chead"><h2>{{ c.name }}</h2><p class="price">{{ c.price }}</p></div>
-      <p>{{ c.text }}</p>
-    </div>
+    <article class="coll">
+      <figure>{{ img(c.image | photo, "(max-width: 800px) 100vw, 360px", c.name) }}</figure>
+      <h2>{{ c.name }}</h2>
+      <p class="ctext">{{ c.text }}</p>
+      <p class="price">{{ c.price }}</p>
+    </article>
     {% endfor %}
   </div>
-  <figure>{{ img(pricing.image | photo, "(max-width: 900px) 100vw, 420px", "A bride in a white dress") }}</figure>
+  <p class="travel">{{ pricing.travel }}</p>
 </section>
-<section class="split rev">
-  <figure>{{ img(pricing.stepsImage | photo, "(max-width: 900px) 100vw, 420px", "Guests dancing at a wedding") }}</figure>
-  <div class="text">
-    <h2 class="big">How booking works</h2>
-    <ol class="steps">{% for s in pricing.steps %}<li>{{ s }}</li>{% endfor %}</ol>
-    <p class="small">{{ pricing.goodToKnow }}</p>
-  </div>
+<section class="booking">
+  <h2 class="big">How it works</h2>
+  <ol class="steps">{% for s in pricing.steps %}<li><span class="n">{{ loop.index }}</span><p>{{ s }}</p></li>{% endfor %}</ol>
 </section>
 <section class="enquire" id="enquire">
   <h2 class="big">Tell me about your day</h2>
-  <p>I reply within two days. You can also write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
   <form class="form" method="post" action="{{ site.formEndpoint or ('mailto:' + site.email) }}" data-endpoint="{{ site.formEndpoint }}">
     <label>Your names<input name="names" required autocomplete="name"></label>
     <label>Email<input name="email" type="email" required autocomplete="email"></label>
-    <label>Wedding date<input name="date" placeholder="Or roughly, e.g. June 2027"></label>
-    <label>Place<input name="place" placeholder="City or venue"></label>
-    <label>Number of guests<input name="guests" inputmode="numeric"></label>
+    <label>Date<input name="date" placeholder="Or roughly"></label>
+    <label>Place<input name="place"></label>
+    <label>Guests<input name="guests" inputmode="numeric"></label>
     <label>Collection
-      <select name="collection">
-        <option>Not sure yet</option>
-        {% for c in pricing.collections %}<option>{{ c.name }}</option>{% endfor %}
-      </select>
+      <select name="collection"><option>Not sure yet</option>{% for c in pricing.collections %}<option>{{ c.name }}</option>{% endfor %}</select>
     </label>
-    <label class="full">Anything else you'd like to share<textarea name="message" rows="4"></textarea></label>
+    <label class="full">Anything else<textarea name="message" rows="3"></textarea></label>
     <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <p class="full consent">By sending this you agree that I use your details to reply to you. More in the <a href="/privacy/">privacy notice</a>.</p>
     <div class="full send"><button class="btn" type="submit">Send</button><p class="status" role="status"></p></div>
+    <p class="full consent">I use your details only to reply. <a href="/privacy/">Privacy</a> · <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
   </form>
 </section>

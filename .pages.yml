@@ -57,7 +57,8 @@ content:
     path: src/_data/pricing.json
     format: json
     fields:
-      - { name: intro, label: Text under "Collections", type: text }
+      - { name: intro, label: Line next to "Collections", type: string }
+      - { name: travel, label: Travel line, type: string }
       - { name: image, label: Photo next to the collections, type: image }
       - name: collections
         label: Collections
@@ -65,8 +66,9 @@ content:
         list: true
         fields:
           - { name: name, label: Name, type: string }
-          - { name: price, label: Price, type: string, description: "e.g. €2,200" }
-          - { name: text, label: What's included, type: text }
+          - { name: price, label: Price, type: string, description: "e.g. from €2,200" }
+          - { name: text, label: One short line, type: string }
+          - { name: image, label: Photo, type: image }
       - { name: stepsImage, label: Photo next to "How booking works", type: image }
       - { name: steps, label: How booking works, type: string, list: true }
       - { name: goodToKnow, label: Good to know (small text), type: text }

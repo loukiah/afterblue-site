@@ -127,3 +127,57 @@ h2{font:400 27px/1.2 var(--serif);margin:0}
   h1,h2.big{font-size:34px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ---- design pass ---- */
+.hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:64px;align-items:end;max-width:1280px;margin:0 auto;padding:16px 40px 0;text-align:left}
+.hero figure{width:100%}
+.hero img{width:100%;height:min(86vh,980px);object-fit:cover}
+.herotext{padding-bottom:12px}
+.intro{margin:0 0 28px;max-width:380px;font:300 34px/1.25 var(--serif);color:var(--ink)}
+.link{font-size:11px;letter-spacing:2.2px;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:4px}
+.story{max-width:1280px;margin-top:160px}
+.row.solo:nth-child(odd) figure{margin:0 auto 0 8%}
+.row.solo:nth-child(even) figure{margin:0 8% 0 auto}
+.row.wide figure{width:calc(100% + 80px);margin-left:-40px}
+.row.pair{grid-template-columns:minmax(0,5fr) minmax(0,4fr);align-items:end;gap:48px}
+.row.pair:nth-child(even){grid-template-columns:minmax(0,4fr) minmax(0,5fr);align-items:start}
+.features{max-width:1280px;margin:180px auto 0;padding:0 40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.feature{display:block}
+.feature figure{aspect-ratio:4/5;overflow:hidden}
+.feature img{width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.feature:hover img{opacity:.88}
+.feature .tname{margin-top:20px;font-size:30px}
+
+.pricing{max-width:1280px;margin:0 auto;padding:72px 40px 0}
+.phead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px 40px;margin-bottom:56px}
+.phead h1{margin:0;font-size:72px;line-height:1}
+.phead p{margin:0;font:300 italic 24px/1.4 var(--serif);color:var(--text)}
+.colls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.coll{margin:0}
+.coll figure{aspect-ratio:3/4;overflow:hidden;margin-bottom:24px}
+.coll img{width:100%;height:100%;object-fit:cover}
+.coll h2{font:300 34px/1.1 var(--serif)}
+.coll .ctext{margin:12px 0 0;font-size:15px;line-height:1.6;color:var(--text)}
+.coll .price{margin:16px 0 0;font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:var(--ink)}
+.travel{margin:48px 0 0;font-size:13px;color:var(--soft)}
+.booking{max-width:1280px;margin:160px auto 0;padding:0 40px}
+.booking .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;border-top:1px solid var(--line);padding-top:32px}
+.booking .steps li{margin:0;padding:0}
+.booking .n{display:block;font:300 48px/1 var(--serif);color:var(--ink);margin-bottom:16px}
+.booking .steps p{margin:0;font-size:15px;line-height:1.6;color:var(--text);max-width:280px}
+.enquire{max-width:720px;margin-top:180px}
+.enquire h2.big{font-size:56px;margin-bottom:56px}
+.consent{text-align:center}
+@media (max-width:800px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:32px;padding:0 20px}
+  .hero img{height:auto;max-height:80vh}
+  .intro{font-size:28px}
+  .row.solo figure{margin:0 auto!important}
+  .row.wide figure{width:100%;margin-left:0}
+  .row.pair,.row.pair:nth-child(even){grid-template-columns:minmax(0,1fr)}
+  .features{grid-template-columns:minmax(0,1fr);padding:0 20px}
+  .pricing,.booking{padding-left:20px;padding-right:20px}
+  .phead h1{font-size:52px}
+  .colls,.booking .steps{grid-template-columns:minmax(0,1fr);gap:56px}
+  .enquire h2.big{font-size:40px}
+}

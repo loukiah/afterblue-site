@@ -4,23 +4,22 @@ seoTitle: "After Blue | Wedding photographer in Berlin and Cyprus"
 ---
 {%- from "photo.njk" import img, story -%}
 <section class="hero">
-  <figure>{{ img(home.hero | photo, "(max-width: 700px) 92vw, 520px", "A bride in black and white between white arches by the sea", true) }}</figure>
-  <p class="intro">{{ home.intro }}</p>
-  <a class="btn" href="/weddings/">See weddings</a>
+  <figure>{{ img(home.hero | photo, "(max-width: 800px) 100vw, 58vw", "A bride in black and white between white arches by the sea", true) }}</figure>
+  <div class="herotext">
+    <p class="intro">{{ home.intro }}</p>
+    <a class="link" href="/weddings/">See weddings</a>
+  </div>
 </section>
 {{ story(home.photos, "Wedding photography by After Blue") }}
 <div class="features">
 {%- for slug in home.featured -%}
 {%- set fw = collections.weddings | bySlug(slug, false) -%}
 {%- if fw -%}
-<section class="feature">
-  <a href="{{ fw.url }}">
-    <figure>{{ img(fw.data.cover | photo, "(max-width: 700px) 92vw, 520px", fw.data.title) }}</figure>
-    <span class="tname">{{ fw.data.title }}</span>
-    {% if fw.data.place %}<span class="tplace">{{ fw.data.place }}</span>{% endif %}
-  </a>
-  <a class="btn" href="{{ fw.url }}">See their day</a>
-</section>
+<a class="feature" href="{{ fw.url }}">
+  <figure>{{ img(fw.data.cover | photo, "(max-width: 700px) 100vw, 520px", fw.data.title) }}</figure>
+  <span class="tname">{{ fw.data.title }}</span>
+  {% if fw.data.place %}<span class="tplace">{{ fw.data.place }}</span>{% endif %}
+</a>
 {%- endif -%}
 {%- endfor -%}
 </div>
