@@ -38,6 +38,12 @@ photos:
   - /media/photos/vasco-f231.jpg
   - /media/photos/vasco-f230.jpg
   - /media/photos/vasco-d151.jpg
+  - /media/photos/vasco-d171.jpg
+  - /media/photos/vasco-d164.jpg
+  - /media/photos/vasco-d184.jpg
   - /media/photos/vasco-d196.jpg
+  - /media/photos/vasco-d199.jpg
+  - /media/photos/vasco-d204.jpg
   - /media/photos/vasco-d206.jpg
+  - /media/photos/vasco-d211.jpg
 ---
