@@ -12,7 +12,7 @@
     var btn = f.querySelector("button");
     btn.disabled = true;
     status.textContent = "Sending…";
-    fetch(endpoint, { method: "POST", body: new FormData(f) })
+    fetch(endpoint, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(f)) })
       .then(function (r) {
         if (!r.ok && r.type !== "opaque") throw new Error();
         f.reset();
