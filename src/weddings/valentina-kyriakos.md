@@ -2,7 +2,7 @@
 title: Valentina & Kyriakos
 slug: valentina-kyriakos
 place: Cyprus
-order: 1
+order: 4
 published: true
 cover: /media/photos/valky-179.jpg
 summary: "A beach wedding in Cyprus, from a white room in the morning to dancing late at night."

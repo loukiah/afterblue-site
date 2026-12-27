@@ -2,7 +2,7 @@
 title: Demos & Evie
 slug: demos-evie
 place: Tulum, Mexico
-order: 2
+order: 3
 published: true
 cover: /media/photos/sel-29.jpg
 intro: ""
