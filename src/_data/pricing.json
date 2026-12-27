@@ -11,13 +11,13 @@
     {
       "name": "Full day",
       "price": "from €2,200",
-      "text": "From getting ready to the first dance.",
+      "text": "From getting ready to the first dance, with a second photographer.",
       "image": "/media/photos/sel-01.jpg"
     },
     {
       "name": "Weekend",
       "price": "from €3,200",
-      "text": "The whole celebration, over a few days.",
+      "text": "The whole celebration, over a few days, with a second photographer.",
       "image": "/media/photos/sel-11.jpg"
     }
   ],
@@ -35,6 +35,36 @@
       "text": "She has such an authentic style that feels completely different from the usual stuff. It's arty and original without feeling forced or overly posed. If you're on the fence, just book her.",
       "name": "Veronica",
       "place": "Greece"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do you work alone?",
+      "a": "On full days and weekends I bring a second photographer, so you're both covered while you get ready and nothing is missed later on. City weddings I photograph on my own."
+    },
+    {
+      "q": "Do you shoot film or digital?",
+      "a": "Both, at every wedding. Your gallery has film and digital photos together, all edited by me, without AI."
+    },
+    {
+      "q": "When do we get our photos?",
+      "a": "Within 8 weeks. Film comes up to 4 weeks later, because it goes to a lab. Your online gallery stays up for 12 months."
+    },
+    {
+      "q": "Do you travel?",
+      "a": "Yes. I photograph weddings in Cyprus, Greece and around the Mediterranean, and in Berlin. Travel within Berlin is included. Anywhere else, travel and stay are part of your quote."
+    },
+    {
+      "q": "How do we book?",
+      "a": "Tell me about your day below. You'll get everything by email, and we can have a call if you like. You sign online and pay 30% to hold the date. The rest is due two weeks before the wedding."
+    },
+    {
+      "q": "Can we move our date?",
+      "a": "Yes, once, if I'm free on the new date."
+    },
+    {
+      "q": "Which languages do you speak?",
+      "a": "Greek, Russian and English."
     }
   ]
 }

@@ -37,6 +37,12 @@ permalink: /pricing/
   <h2 class="big">How it works</h2>
   <ol class="steps">{% for s in pricing.steps %}<li><span class="n">{{ loop.index }}</span><p>{{ s }}</p></li>{% endfor %}</ol>
 </section>
+<section class="faq">
+  <h2 class="big">Questions</h2>
+  {% for f in pricing.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+  {% endfor %}
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in pricing.faq %}{"@type":"Question","name":{{ f.q | dump | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | dump | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}</script>
 <section class="enquire" id="enquire">
   <h2 class="big">Tell me about your day</h2>
   <p class="reply">{{ pricing.replyLine }}</p>
