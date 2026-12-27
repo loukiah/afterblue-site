@@ -4,7 +4,7 @@ slug: valentina-kyriakos
 place: Cyprus
 order: 1
 published: true
-cover: /media/photos/valky-004.jpg
+cover: /media/photos/valky-200.jpg
 summary: "A beach wedding in Cyprus, from a white room in the morning to dancing late at night."
 intro: ""
 shotOn: ""

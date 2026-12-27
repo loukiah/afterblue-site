@@ -4,7 +4,7 @@ slug: demos-evie
 place: Tulum, Mexico
 order: 2
 published: true
-cover: /media/photos/tulum-11.jpg
+cover: /media/photos/tulum-24.jpg
 intro: ""
 summary: "A few days by the sea in Tulum."
 shotOn: ""
