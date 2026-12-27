@@ -73,6 +73,14 @@ content:
       - { name: stepsImage, label: Photo next to "How booking works", type: image }
       - { name: steps, label: How booking works, type: string, list: true }
       - { name: goodToKnow, label: Good to know (small text), type: text }
+      - name: words
+        label: Words from couples
+        type: object
+        list: true
+        fields:
+          - { name: text, label: Their words, type: text }
+          - { name: name, label: First names, type: string }
+          - { name: place, label: Where they married, type: string }
 
   - name: site
     label: Contact & settings

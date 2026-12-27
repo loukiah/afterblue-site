@@ -23,6 +23,16 @@ permalink: /pricing/
   </div>
   <p class="travel">{{ pricing.travel }}</p>
 </section>
+{% if pricing.words and pricing.words.length %}
+<section class="words">
+  {% for w in pricing.words %}
+  <blockquote class="quote">
+    <p>{{ w.text }}</p>
+    <footer>{{ w.name }}{% if w.place %}, {{ w.place }}{% endif %}</footer>
+  </blockquote>
+  {% endfor %}
+</section>
+{% endif %}
 <section class="booking">
   <h2 class="big">How it works</h2>
   <ol class="steps">{% for s in pricing.steps %}<li><span class="n">{{ loop.index }}</span><p>{{ s }}</p></li>{% endfor %}</ol>
