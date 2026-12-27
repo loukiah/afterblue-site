@@ -1,21 +1,21 @@
 {
-  "intro": "I photograph every wedding myself, on digital with some 35mm film, and edit every photo by hand. Travel within Berlin and to Cyprus is included. For weddings anywhere else, travel and a place to stay are added.",
+  "intro": "Every wedding is a little different, so each collection is a starting point we shape around your day. Travel within Berlin and to Cyprus is included. For weddings anywhere else, travel is added.",
   "image": "/media/photos/sel-24.jpg",
   "collections": [
     {
       "name": "City wedding",
       "price": "€1,400",
-      "text": "Up to 5 hours, for a registry office and a small celebration after. Portraits of the two of you, family groups and around 200 photos in an online gallery."
+      "text": "For a registry office and a small celebration after. Portraits of the two of you, your family, and an online gallery to share."
     },
     {
       "name": "Full day",
       "price": "€2,200",
-      "text": "Around 10 hours, from getting ready to late in the party. Portraits, family groups, a call before the day to plan it, and around 400 photos in an online gallery."
+      "text": "From getting ready in the morning to the first dances at night. A call before the day to plan it together, portraits, family photos and an online gallery."
     },
     {
       "name": "Weekend",
       "price": "€3,200",
-      "text": "For when everyone gathers for a few days. The full wedding day, plus up to 4 hours of the welcome drinks, a beach day or the morning after. Around 600 photos in an online gallery."
+      "text": "For when everyone gathers for a few days. The wedding day, plus the welcome dinner, a day at the beach or the morning after."
     }
   ],
   "stepsImage": "/media/photos/sel-19.jpg",
