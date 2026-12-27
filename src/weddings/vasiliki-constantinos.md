@@ -11,8 +11,10 @@ shotOn: ""
 quote: ""
 photos:
   - /media/photos/vasco-f01.jpg
+  - /media/photos/vasco-d005.jpg
   - /media/photos/vasco-f04.jpg
   - /media/photos/vasco-f05.jpg
+  - /media/photos/vasco-f06.jpg
   - /media/photos/vasco-f08.jpg
   - /media/photos/vasco-f09.jpg
   - /media/photos/vasco-f02.jpg
@@ -26,6 +28,7 @@ photos:
   - /media/photos/vasco-f17.jpg
   - /media/photos/vasco-f19.jpg
   - /media/photos/vasco-f21.jpg
+  - /media/photos/vasco-f13.jpg
   - /media/photos/vasco-f22.jpg
   - /media/photos/vasco-f24.jpg
   - /media/photos/vasco-f28.jpg
