@@ -1,12 +1,13 @@
 ---
 layout: base.njk
-seoTitle: "After Blue | Wedding photographer in Berlin and Cyprus"
+seoTitle: "After Blue | Wedding photographer in Cyprus, Greece and Berlin"
 ---
 {%- from "photo.njk" import img, story -%}
 <section class="hero">
   <figure>{{ img(home.hero | photo, "(max-width: 800px) 100vw, 58vw", "A bride in black and white between white arches by the sea", true) }}</figure>
   <div class="herotext">
     <p class="intro">{{ home.intro }}</p>
+    {% if home.where %}<p class="where">{{ home.where }}</p>{% endif %}
     <p class="links"><a class="link" href="/weddings/">See weddings</a><a class="link" href="/pricing/#enquire">Check your date</a></p>
   </div>
 </section>

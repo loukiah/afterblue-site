@@ -1,6 +1,6 @@
 {
   "hero": "/media/photos/sel-04.jpg",
-  "intro": "Documentary wedding photography on film and digital. Based in Berlin, working across Europe.",
+  "intro": "Documentary wedding photography on film and digital.",
   "photos": [
     "/media/photos/valky-224.jpg",
     "/media/photos/tulum-22.jpg",
@@ -16,5 +16,6 @@
   "featured": [
     "valentina-kyriakos",
     "demos-evie"
-  ]
+  ],
+  "where": "Cyprus, Greece and the Mediterranean. Based in Berlin."
 }
