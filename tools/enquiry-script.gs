@@ -113,3 +113,19 @@ function done() {
 function setup() {
   Logger.log(sheet().getParent().getUrl());
 }
+
+// Shows how many emails the script can still send today.
+function quota() {
+  Logger.log('Emails left today: ' + MailApp.getRemainingDailyQuota());
+}
+
+// Removes the rows from the RobertIdody spam run on 28 Dec 2026.
+function removeSpamRows() {
+  const sh = sheet();
+  const vals = sh.getDataRange().getValues();
+  let n = 0;
+  for (let i = vals.length - 1; i >= 1; i--) {
+    if (String(vals[i][1]).trim() === 'RobertIdody') { sh.deleteRow(i + 1); n++; }
+  }
+  Logger.log('Removed ' + n + ' rows, ' + (sh.getLastRow() - 1) + ' left');
+}
