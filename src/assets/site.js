@@ -5,6 +5,7 @@
   if (!f) return;
   var endpoint = f.dataset.endpoint;
   var status = f.querySelector(".status");
+  var opened = Date.now();
   f.addEventListener("submit", function (e) {
     if (f.website && f.website.value) { e.preventDefault(); return; }
     if (!endpoint) return;
@@ -12,7 +13,7 @@
     var btn = f.querySelector("button");
     btn.disabled = true;
     status.textContent = "Sending…";
-    fetch(endpoint, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(f)) })
+    fetch(endpoint, { method: "POST", mode: "no-cors", body: (function () { var d = new URLSearchParams(new FormData(f)); d.set("k", "ab-" + new Date().getFullYear()); d.set("t", String(Date.now() - opened)); return d; })() })
       .then(function (r) {
         if (!r.ok && r.type !== "opaque") throw new Error();
         f.reset();

@@ -9,9 +9,21 @@ const SITE = 'https://afterblueweddings.com';
 function doPost(e) {
   const p = (e && e.parameter) || {};
   if (p.website) return done(); // spam trap
+  // Real enquiries come through the page script, which adds a check value and the time spent on the form.
+  const year = new Date().getFullYear();
+  if (p.k !== 'ab-' + year && p.k !== 'ab-' + (year - 1)) return done();
+  if (!(Number(p.t) > 4000)) return done();
   const names = clean(p.names);
   const email = clean(p.email);
-  if (!email || email.indexOf('@') < 0) return done();
+  if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return done();
+  // A wedding date in a past year is a bot.
+  const y = String(p.date || '').match(/(19|20)\d\d/);
+  if (y && Number(y[0]) < year) return done();
+  // One automatic reply per address every six hours.
+  const cache = CacheService.getScriptCache();
+  const key = 'e:' + email.toLowerCase();
+  if (cache.get(key)) return done();
+  cache.put(key, '1', 21600);
 
   sheet().appendRow([new Date(), names, email, clean(p.date), clean(p.place),
     clean(p.guests), clean(p.collection), clean(p.message), 'New']);

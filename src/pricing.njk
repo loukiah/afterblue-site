@@ -46,7 +46,7 @@ permalink: /pricing/
 <section class="enquire" id="enquire">
   <h2 class="big">Tell me about your day</h2>
   <p class="reply">{{ pricing.replyLine }}</p>
-  <form class="form" method="post" action="{{ site.formEndpoint or ('mailto:' + site.email) }}" data-endpoint="{{ site.formEndpoint }}">
+  <form class="form" method="post" action="mailto:{{ site.email }}" data-endpoint="{{ site.formEndpoint }}">
     <label>Your names<input name="names" required autocomplete="name"></label>
     <label>Email<input name="email" type="email" required autocomplete="email"></label>
     <label>Date<input name="date" placeholder="Or the month"></label>
