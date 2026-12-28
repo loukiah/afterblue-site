@@ -25,13 +25,20 @@ function doPost(e) {
   if (cache.get(key)) return done();
   cache.put(key, '1', 21600);
 
-  sheet().appendRow([new Date(), names, email, clean(p.date), clean(p.place),
+  const sh = sheet();
+  sh.appendRow([new Date(), names, email, clean(p.date), clean(p.place),
     clean(p.guests), clean(p.collection), clean(p.message), 'New']);
+  const row = sh.getLastRow();
 
-  const opts = { name: 'Loukia, Afterblue', replyTo: FROM };
-  if (GmailApp.getAliases().indexOf(FROM) > -1) opts.from = FROM;
-  GmailApp.sendEmail(email, 'Thank you for writing', reply(names, clean(p.date)), opts);
+  try {
+    const opts = { name: 'Loukia, Afterblue', replyTo: FROM };
+    if (GmailApp.getAliases().indexOf(FROM) > -1) opts.from = FROM;
+    GmailApp.sendEmail(email, 'Thank you for writing', reply(names, clean(p.date)), opts);
+  } catch (err) {
+    sh.getRange(row, 9).setValue('New (automatic reply failed: ' + err.message + ')');
+  }
 
+  try {
   MailApp.sendEmail({
     to: NOTIFY,
     replyTo: email,
@@ -46,9 +53,12 @@ function doPost(e) {
       '',
       clean(p.message),
       '',
-      'All enquiries: ' + sheet().getParent().getUrl()
+      'All enquiries: ' + sh.getParent().getUrl()
     ].join('\n')
   });
+  } catch (err) {
+    sh.getRange(row, 10).setValue('Notification failed: ' + err.message);
+  }
   return done();
 }
 
